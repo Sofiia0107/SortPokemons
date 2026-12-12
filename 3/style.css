@@ -1,0 +1,61 @@
+body {
+    background: url(img/back.jpg);
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 97vh;
+}
+header {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+.search-form {
+    display: flex;
+    justify-content: center;
+    padding: 2rem 3rem;
+    background: rgba(255, 255, 255, 0.6);
+    border: 3px solid black;
+    border-radius: 5rem;
+}
+#search {
+    font-size: 32px;
+    border: none;
+    background: none;
+    outline: none;
+    border-bottom: 2px solid rgb(202, 125, 232);
+}
+#search::placeholder {
+    color: rgb(154, 70, 154);
+}
+#submit {
+    border: none;
+    background: none;
+    font-size: 32px;;
+}
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pokemon {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 3rem;
+    background: rgba(255, 255, 255, 0.8);
+    border: 3px solid black;
+    border-radius: 5rem;
+    min-width: 400px;
+}
+.pokemon img {
+    width: 60%;
+}
+.pokemon p, li {
+    font-size: 18px;
+}
+.pokemon h1 {
+    font-size: 45px;
+}

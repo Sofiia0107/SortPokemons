@@ -1,0 +1,127 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: "Dancing Script", cursive;
+    background: rgb(189, 50, 50);
+    min-height: 100vh;
+    color: rgb(255, 228, 50);
+}
+header {
+    font-size: 45px;
+    letter-spacing: 8px;
+    text-align: center;
+    color: rgb(255, 228, 50);
+}
+.lantern {
+    width: 20%;
+    position: fixed;
+    top: 10px;
+    animation: float 6s ease-in-out infinite;
+}
+.lantern.left{
+    left: 0;
+}
+.lantern.right{
+    right: 0;
+}
+
+@keyframes float{
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-1rem);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+.house {
+    /* margin: 0 20%; */
+    flex: 1;
+}
+.roof {
+    width: 100%;
+    display: block;
+}
+.block {
+    border: 5px solid black;
+    background: rgba(0, 0, 0, 0.2);
+    padding: 3rem;
+    margin: 0 3rem;
+}
+.window {
+    border: inherit;
+    background: rgb(90, 13, 13);
+    height: 100%;
+    text-align: center;
+    padding: 1rem;
+}
+.window img{
+    width: 50%;
+    border-radius: 1rem;
+}
+main{
+    display: flex;
+}
+.window ul{
+    list-style: none;
+    font-size: 1.5rem;
+}
+.window h2{
+    font-size: 2rem;
+    /* color: rgb(225, 178, 8);; */
+}
+.order h2{
+    text-align: center;
+    margin-top: 1.5rem;
+    font-size: 2.5rem;
+}
+#order-form {
+    margin: 0 auto;
+    width: 18rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem 2rem;
+}
+#order-form label {
+    color: black;
+    font-size: 1.7rem;
+}
+#order-form input, button {
+    border: none;
+    background: burlywood;
+    padding: 5px 15px;
+    border-radius: 1rem;
+    outline: none;
+    margin: 5px 0;
+}
+#submit {
+    align-self: center;
+    background: rgb(255, 190, 68);
+    font-size: 1rem;
+}
+#order-table{
+    width: 80%;
+    margin:  0 auto;
+}
+#order-table th:first-child{
+    border-top-left-radius: 15px;
+}
+#order-table th:last-child{
+    border-top-right-radius: 15px;
+}
+#order-table th{
+    background: rgb(0, 252, 151);
+    padding: 10px;
+    font-size: 1.5rem;
+    color: black;
+}
+#order-table td{
+    background: rgba(0, 0, 0, 0.2);
+    padding: 5px;
+}

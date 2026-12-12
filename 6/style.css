@@ -1,0 +1,64 @@
+body {
+    background: url(img/back.jpg);
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    background-repeat: no-repeat; 
+    /* background-size: cover;
+    background-position: center; */
+    min-height: 97vh;
+}
+header {
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+.imglogo{
+    width: 350px;
+}
+.sort-form, #filter-form {
+    max-width: 1200px;
+    margin: 10px auto;
+    /* background: rgb(212, 183, 226); */
+    background: #EEAECA;
+    background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px 0;
+}
+.inputs {
+    display: flex;
+}
+input, p{
+    margin-right: 15px;
+}
+#result {
+    margin: 0 auto;
+    max-width: 1200px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-gap: 15px;
+    margin-top: 30px;
+}
+.pokemon {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem 3rem;
+    background: rgba(255, 255, 255, 0.8);
+    border: 3px solid black;
+    border-radius: 5rem;
+    /* min-width: 100px; */
+}
+.pokemon img {
+    width: 60%;
+}
+.pokemon p, li {
+    font-size: 18px;
+}
+.pokemon h1 {
+    font-size: 30px;
+}
